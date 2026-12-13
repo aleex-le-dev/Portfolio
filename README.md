@@ -1,3 +1,5 @@
+![Aperçu de Portfolio - Développeur Web  En cours ! 👨‍💻](docs/banniere.png)
+
 # Portfolio - Développeur Web [ En cours !] 👨‍💻
 
 **Vous pouvez visualiser ce portfolio en ligne ici : [https://portfoliodiiablex.netlify.app/](https://portfoliodiiablex.netlify.app/)**
